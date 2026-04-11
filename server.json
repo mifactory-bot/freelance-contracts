@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mifactory-bot/mifactory-contratos",
+  "description": "Freelance contracts via API for any country. AI-generated or PDF. Pay-per-use: $5-$20.",
+  "repository": {
+    "url": "https://github.com/mifactory-bot/freelance-contracts",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@mifactory-bot/contratos-mcp",
+      "version": "1.1.0",
+      "transport": {
+        "type": "streamable-http",
+        "url": "https://freelance-contratos.vercel.app/mcp"
+      }
+    }
+  ]
+}
